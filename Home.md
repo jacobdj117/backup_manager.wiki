@@ -7,6 +7,6 @@ TODO:
 * Add help command
 * Add printout of contents of target directories after copy (provide user feedback)
 * Add in progress message to notify user of progress through large copies
-* Add ability to edit configs
+* Add ability to list and edit configs
 * Make config location be the same directory as the script
 * Add support for individual files
