@@ -1,11 +1,12 @@
 Welcome to the backup_manager wiki!
 
 TODO:
-* Make config location be the same directory as the script
 * Add error checking for file paths existing and for file permissions
-* Add support for individual files
-* Add help command
+** If output path does not exist, prompt user to either cancel the run or create the directory
 * Make more resilient to other files/directories existing in the target directories
-* Add ability to edit configs
+* Add help command
 * Add printout of contents of target directories after copy (provide user feedback)
 * Add in progress message to notify user of progress through large copies
+* Add ability to edit configs
+* Make config location be the same directory as the script
+* Add support for individual files
