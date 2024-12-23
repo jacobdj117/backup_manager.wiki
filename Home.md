@@ -10,3 +10,4 @@ TODO:
 * Add ability to list and edit configs
 * Make config location be the same directory as the script
 * Add support for individual files
+* Refactor to use struct for sources and outputs
