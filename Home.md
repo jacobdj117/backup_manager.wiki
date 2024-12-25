@@ -6,7 +6,7 @@ TODO:
 * Make more resilient to other files/directories existing in the target directories
 * Add help command
 * Add in progress message to notify user of progress through large copies
-* Add ability to list and edit configs
+* Add ability to edit configs
 * Make config location be the same directory as the script
 * Add support for individual files
 * Refactor to use struct for sources and outputs
