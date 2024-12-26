@@ -1,6 +1,7 @@
 Welcome to the backup_manager wiki!
 
 TODO:
+* Make directory contents list sorted numerically by version numbers
 * Make more resilient to other files/directories existing in the target directories
 * Add in progress message to notify user of progress through large copies
 * Add ability to edit configs
